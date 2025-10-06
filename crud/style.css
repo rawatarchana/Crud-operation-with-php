@@ -1,0 +1,18 @@
+.main{
+    background-color :rgb(255, 255, 255) !important;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 1px solid rgb(115, 115, 205);
+    
+}
+.container{
+    margin-top: 100px;
+}
+.table{
+    margin-top: 50px;
+}
+
+
+b{
+    font-size: 30px;
+}
